@@ -22,8 +22,14 @@ calendar's time grid is scaled to about 90% of its previous height on desktop
 and mobile. Replace the conference abstract on the home page when it is ready.
 The home page supporter logos are stored in `assets/images/`.
 
-The call pages are placeholders; edit the files under `calls/` when the call
-details are ready. The landing-page background can be changed using the
+Edit the files under `calls/` to update the call pages. Write the call text in
+the Markdown body, and optionally set `due_date` (a display string),
+`submission_url`, and a `timeline` list of `label` and `detail` entries in
+front matter. The deadline appears above the text and in the timeline; the
+submission link appears as a button. Omit these fields when details are not
+yet available.
+
+The landing-page background can be changed using the
 `--hero-background` CSS variable; the previous green is `var(--accent)`.
 
 To add a participant, create a Markdown file in `_participants/`, for example
