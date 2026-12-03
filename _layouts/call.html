@@ -8,6 +8,22 @@ layout: default
       <p class="eyebrow"><span class="small-square"></span> Frictions / 1–5 March / <span lang="es">marzo</span> 2027</p>
       <h1>{{ page.title }}{% if page.title_es %} / <span lang="{% if page.title_es == '[text in spanish placeholder]' %}en{% else %}es{% endif %}">{{ page.title_es }}</span>{% endif %}</h1>
     </div>
-    <div class="schedule-intro">{{ content }}{% if page.content_es %}<div lang="{% if page.content_es == '[text in spanish placeholder]' %}en{% else %}es{% endif %}">{{ page.content_es | markdownify }}</div>{% endif %}</div>
+  </div>
+  <div class="call-content">
+    {% if page.due_date and page.due_date != empty %}<p class="call-deadline"><strong>Due by / <span lang="es">Fecha límite</span>: {{ page.due_date | escape }}</strong></p>{% endif %}
+    {{ content }}
+    {% if page.content_es %}<div lang="{% if page.content_es == '[text in spanish placeholder]' %}en{% else %}es{% endif %}">{{ page.content_es | markdownify }}</div>{% endif %}
+    {% assign has_deadline = false %}
+    {% if page.due_date and page.due_date != empty %}{% assign has_deadline = true %}{% endif %}
+    {% if has_deadline or page.timeline and page.timeline != empty %}
+    <section class="call-timeline">
+      <h2>Timeline / <span lang="es">Fechas clave</span></h2>
+      <dl>
+        {% if page.due_date and page.due_date != empty %}<div><dt>Last day for submissions</dt><dd>{{ page.due_date | escape }}</dd></div>{% endif %}
+        {% for item in page.timeline %}<div><dt>{{ item.label | escape }}</dt><dd>{{ item.detail | escape }}</dd></div>{% endfor %}
+      </dl>
+    </section>
+    {% endif %}
+    {% if page.submission_url and page.submission_url != empty %}<a class="button" href="{{ page.submission_url | escape }}"><span>Submit your contribution / <span lang="es">Enviar propuesta</span></span> <span aria-hidden="true">↗</span></a>{% endif %}
   </div>
 </article>
