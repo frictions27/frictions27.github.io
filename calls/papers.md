@@ -5,7 +5,7 @@ title_es: convocatoria de ponencias
 content_es: "[text in spanish placeholder]"
 permalink: /calls/papers/
 due_date: "17 January 2027"
-submission_url: https://app.oxfordabstracts.com/register/event/78845
+submission_url: https://app.oxfordabstracts.com/stages/84554/submitter
 timeline:
   - label: Outcomes and confirmation
     detail: "We will revert to you on a rolling basis within a few weeks; last outcomes sent by 31 January 2027"
