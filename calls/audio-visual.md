@@ -16,7 +16,7 @@ We welcome submissions of artworks or audio-visual contributions of any kind tha
 
 Artworks and audio-visual submissions may include but are not limited to spoken word poetry, short films, reportage or documentary, cartography, drawings, sound-art or videography. 
 
-Submissions will benefit from peer review, and sharp critical response.
+Submissions will be presented in the Manchester SODA cinema, benefit from rigorous peer review and discussion during the symposium. Following the symposium we will be in touch with participants about publication of our collected works in some form of edited volume.
 
 Priority will be given to submission where the author can attend a majority of events during the core days of the symposium Wednesday March 3 to Thursday March 4.
 
