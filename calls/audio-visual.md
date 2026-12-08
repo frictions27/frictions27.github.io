@@ -3,7 +3,7 @@ layout: call
 title: call for audio-visual material and artwork
 title_es: convocatoria de obras artísticas
 content_es: "[text in spanish placeholder]"
-permalink: /calls/artwork/
+permalink: /calls/audio-visual/
 due_date: "17 January 2027"
 submission_url: https://app.oxfordabstracts.com/stages/84554/submitter
 timeline:
