@@ -5,9 +5,9 @@ category: panel
 category_es: Mesas redondas y conferencias
 kind: plenary
 day: 3
-time: "11:00–12:00"
-slot: 11
-length: 1
+time: "10:00–12:00"
+slot: 10
+length: 1.5
 venue: ""
 session_organizer: "Jens Haendeler, Leonardo Parra Agudelo"
 speakers: []
