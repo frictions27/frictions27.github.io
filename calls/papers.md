@@ -14,6 +14,6 @@ timeline:
 ---
 We welcome submissions of short papers which contend with the 'frictions' between science-making and communal (ecological, political, territorial) struggles. 
 
-Papers can be work in progress, and should be around 2,500 words in length. We seek papers that are argumentative or outline clear postulates. We particularly welcome papers that are provocative, and/or stem from lived experience. The manuscripts will be shared with participants prior to the symposium. Events will serve as an opportunity to test ideas and receive response. Texts do not have to follow normative academic standards. 
+Papers can be work in progress, and should be around 2,500 words to 5,000 in length and will be shared with participants as printed drafts during the symposium. We seek papers that are argumentative or outline clear postulates. We particularly welcome papers that are provocative, and/or stem from lived experience. Events will serve as an opportunity to test ideas and receive response. Texts do not have to follow normative academic standards. 
 
 Submissions will be presented by the author(s), benefit from rigorous peer review and discussion during the symposium. Following the symposium we will be in touch with participants about publication of our collected works in some form of edited volume.
