@@ -2,7 +2,11 @@
 layout: call
 title: call for papers
 title_es: convocatoria de ponencias
-content_es: "[text in spanish placeholder]"
+content_es: "Recibimos propuestas de artículos breves que aborden las «fricciones» entre la producción de conocimiento científico y las luchas comunitarias (ecológicas, políticas y territoriales).
+
+Los textos pueden estar en proceso de elaboración y deberán tener una extensión aproximada de entre 2.500 y 5.000 palabras. Se compartirán con las personas participantes en forma de borradores impresos durante el simposio. Buscamos textos argumentativos o que planteen postulados claros. Nos interesan especialmente aquellos que sean provocadores y/o que surjan de experiencias vividas. Las actividades del simposio serán una oportunidad para poner a prueba las ideas y recibir comentarios y respuestas. Los textos no tienen que ajustarse necesariamente a las convenciones académicas habituales.
+
+Los trabajos seleccionados serán presentados por sus autores o autoras y se someterán a un riguroso proceso de evaluación por pares (peer review) y discusión durante el simposio. Una vez finalizado el encuentro, nos pondremos en contacto con las personas participantes para explorar la posibilidad de publicar los trabajos recopilados en algún tipo de volumen editado."
 permalink: /calls/papers/
 due_date: "17 January 2027"
 submission_url: https://app.oxfordabstracts.com/stages/84554/submitter
