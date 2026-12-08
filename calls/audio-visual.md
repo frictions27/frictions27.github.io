@@ -2,7 +2,15 @@
 layout: call
 title: call for audio-visual material and artwork
 title_es: convocatoria de obras artísticas
-content_es: "[text in spanish placeholder]"
+content_es: "Recibimos propuestas de obras artísticas o contribuciones audiovisuales de cualquier tipo que puedan compartirse con las personas participantes del simposio mediante presentación digital, proyección o reproducción de audio. Si su propuesta es seleccionada, será presentada en la sala de cine de Manchester SODA el jueves 4 de marzo de 2027, ante las personas participantes del simposio. Después de la proyección o presentación, tendrá lugar una conversación con el/la artista.
+
+Las obras y contribuciones audiovisuales pueden incluir, entre otras posibilidades, poesía hablada (spoken word), cortometrajes, reportajes o documentales, cartografías, dibujos, arte sonoro y producciones audiovisuales.
+
+Las propuestas seleccionadas se presentarán en el cine de Manchester SODA y se beneficiarán de un proceso riguroso de evaluación por pares (peer review), así como de espacios de discusión durante el simposio. Una vez finalizado el encuentro, nos pondremos en contacto con las personas participantes para explorar la posibilidad de publicar los trabajos recopilados en algún tipo de volumen editado.
+
+Se dará prioridad a aquellas propuestas cuyos autores o autoras puedan asistir a la mayoría de las actividades durante los días centrales del simposio, del miércoles 3 al jueves 4 de marzo.
+
+Por favor, envíe el título y un resumen de su propuesta (250 palabras) a través del enlace que aparece a continuación."
 permalink: /calls/audio-visual/
 due_date: "17 January 2027"
 submission_url: https://app.oxfordabstracts.com/stages/84554/submitter
